@@ -1,0 +1,2 @@
+Page 1: Tokenization, Stemming, Lemmatization, and Stopword Removal.
+Page 2: TF-IDF, Bag of Words, Word2Vec Embeddings, and Transformer Self-Attention.
